@@ -10,10 +10,9 @@ class Solution:
         res = 0
         xTemp = x
 
-        print(weights)
+  
         for i in range(n):
-            print(weights[i].shape)
-            print(xTemp.reshape(-1,1).shape)
+      
             res = weights[i].T @ xTemp.reshape(-1,1) + biases[i].reshape(-1,1)
 
             if (i == n-1):
