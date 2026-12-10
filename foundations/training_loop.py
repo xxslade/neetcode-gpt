@@ -10,7 +10,7 @@ class Solution:
         m = len(y)
         y = y.reshape(m,1)
         W = np.zeros((d,1))
-        b = 0.0
+        b = 0
 
         for _ in range(epochs):
             yPred = x@W + b
