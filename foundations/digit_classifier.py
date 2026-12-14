@@ -8,7 +8,7 @@ class Solution(nn.Module):
         torch.manual_seed(0)
         # Architecture: Linear(784, 512) -> ReLU -> Dropout(0.2) -> Linear(512, 10) -> Sigmoid
         self.layer1 = nn.Linear(784, 512)
-        self.layer2 = nn.ReLU(512)
+        self.layer2 = nn.ReLU()
         self.layer3 = nn.Dropout(0.2)
         self.layer4 = nn.Linear(512,10)
     
